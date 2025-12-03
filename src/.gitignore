@@ -1,0 +1,36 @@
+
+
+# Ignore compiled object files
+*.o
+*.obj
+
+# Ignore compiled executables
+*.exe
+*.out
+*.elf
+
+# Ignore VS Code / IDE folders
+.vscode/
+.idea/
+
+# Ignore build directories
+/build/
+/bin/
+/debug/
+ /release/
+
+# Ignore irrigation output log created by program
+irrigation_log.txt
+
+# Ignore temporary files
+*.tmp
+*.log
+*.bak
+*.swp
+
+# Ignore macOS system files
+.DS_Store
+
+# Ignore Windows system files
+Thumbs.db
+
